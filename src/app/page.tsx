@@ -8,6 +8,8 @@ import { ContentEngineSection } from '@/components/ultrapaw/content-engine'
 import { Footer } from '@/components/ultrapaw/footer'
 import { PipocaChat } from '@/components/ultrapaw/pipoca-chat'
 import { LegalPagesModal } from '@/components/ultrapaw/legal-pages'
+import { CartDrawer } from '@/components/ultrapaw/cart-drawer'
+import { CheckoutModal } from '@/components/ultrapaw/checkout-modal'
 
 export default function Home() {
   return (
@@ -36,6 +38,8 @@ export default function Home() {
 
       <PipocaChat />
       <LegalPagesModal />
+      <CartDrawer />
+      <CheckoutModal />
     </div>
   )
 }

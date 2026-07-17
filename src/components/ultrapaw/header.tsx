@@ -30,6 +30,7 @@ export function Header() {
   const cartCount = useUltraPawStore((s) => s.cartCount())
   const mobileMenuOpen = useUltraPawStore((s) => s.mobileMenuOpen)
   const setMobileMenuOpen = useUltraPawStore((s) => s.setMobileMenuOpen)
+  const setCartDrawerOpen = useUltraPawStore((s) => s.setCartDrawerOpen)
 
   return (
     <header className="sticky top-0 z-50 w-full glass border-b border-ultra-border">
@@ -117,8 +118,9 @@ export function Header() {
         <div className="flex items-center gap-2">
           {/* Cart */}
           <button
+            onClick={() => setCartDrawerOpen(true)}
             className="relative flex h-10 w-10 items-center justify-center rounded-full text-ultra-text-muted transition-colors hover:bg-ultra-warm hover:text-ultra-emerald"
-            aria-label="Cart"
+            aria-label="Abrir carrinho"
           >
             <ShoppingCart className="h-5 w-5" />
             {cartCount > 0 && (

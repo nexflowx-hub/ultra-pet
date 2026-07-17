@@ -16,6 +16,8 @@ interface CartItem {
 
 export type LegalPageId = 'privacy' | 'terms' | 'cookies' | 'shipping' | 'returns' | 'payment-methods'
 
+export type PaymentMethodType = 'mb_way' | 'multibanco' | 'card' | 'pix'
+
 interface UltraPawState {
   // Region & Currency
   region: Region
@@ -46,6 +48,14 @@ interface UltraPawState {
   // Legal Pages Modal
   legalPageOpen: LegalPageId | null
   setLegalPageOpen: (page: LegalPageId | null) => void
+
+  // Cart Drawer
+  cartDrawerOpen: boolean
+  setCartDrawerOpen: (open: boolean) => void
+
+  // Checkout Modal
+  checkoutOpen: boolean
+  setCheckoutOpen: (open: boolean) => void
 }
 
 const regionConfig = {
@@ -108,4 +118,12 @@ export const useUltraPawStore = create<UltraPawState>((set, get) => ({
   // Legal Pages Modal
   legalPageOpen: null,
   setLegalPageOpen: (page) => set({ legalPageOpen: page }),
+
+  // Cart Drawer
+  cartDrawerOpen: false,
+  setCartDrawerOpen: (open) => set({ cartDrawerOpen: open }),
+
+  // Checkout Modal
+  checkoutOpen: false,
+  setCheckoutOpen: (open) => set({ checkoutOpen: open }),
 }))
