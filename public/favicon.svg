@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
+  <defs>
+    <linearGradient id="fg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#059669"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+  </defs>
+  <rect width="32" height="32" rx="6" fill="url(#fg)"/>
+  <ellipse cx="11" cy="10" rx="3" ry="3.5" fill="white"/>
+  <ellipse cx="21" cy="10" rx="3" ry="3.5" fill="white"/>
+  <ellipse cx="7" cy="16" rx="2.5" ry="3" fill="white"/>
+  <ellipse cx="25" cy="16" rx="2.5" ry="3" fill="white"/>
+  <path d="M9 20c0-3.5 3-6 7-6s7 2.5 7 6c0 5-3.5 8-7 8s-7-3-7-8z" fill="white"/>
+  <text x="16" y="26" text-anchor="middle" font-family="system-ui" font-weight="900" font-size="6" fill="#059669">UP</text>
+</svg>
